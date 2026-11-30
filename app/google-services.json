@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "1044211320484",
-    "project_id": "aasha-b6847",
-    "storage_bucket": "aasha-b6847.firebasestorage.app"
+    "project_number": "233303948120",
+    "project_id": "laundryslot-381d1",
+    "storage_bucket": "laundryslot-381d1.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1044211320484:android:ed8c40e0444338a6f7c831",
+        "mobilesdk_app_id": "1:233303948120:android:66dd6a01c51bfe84f2832d",
         "android_client_info": {
-          "package_name": "com.example.aasha"
+          "package_name": "com.example.laundryslot"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyB2pNdopOvdxOvx6CawK8C0eIO5uxJGerE"
+          "current_key": "AIzaSyDvpKtnS9uYXADUJFQjbInfm_SvrwcvTHk"
         }
       ],
       "services": {

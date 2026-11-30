@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.aasha"
+    namespace = "com.example.laundryslot"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.aasha"
+        applicationId = "com.example.laundryslot"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
